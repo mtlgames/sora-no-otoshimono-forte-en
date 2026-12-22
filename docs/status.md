@@ -2,7 +2,10 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9 (release built, not published). Last build: v1.0 package in release/ (patched CRC32 1F211647, 2026-10-15).
+- **Phase:** 9 (released). v1.1, 2026-12-22: v1.0 with the dump's header CRC (BA2D) kept, nothing else changed
+  (tools/nds.py keep_crc; ROM SHA-1 73452d2a, rebuilt from source byte-identical). nds-bootstrap finds this game's
+  anti-piracy fix (TFLJ-BA2D.ips) by game code + header CRC. Booted in DeSmuME; not tested on hardware, and not known
+  to help issue #1 (YSMenu error 4). v1.0: 2026-10-15, CRC32 1F211647.
 - **Done:** engine (VWF, overflow boxes), all 20,046 script strings translated + merged, names, misc files, arm9
   strings, graphics specs for every screen found (incl. staff roll, EventMain tutorial, NormalMain delusion banner),
   sampled review. English logo (MainTitle/logo_en.py) on title, episode logo, staff roll, options. Leftover-Japanese
@@ -11,6 +14,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
   all unlock screens. Fixed from QA: Trial pack block lengths (scenes stuck at 00:00), quote glyphs, Trial lines kept
   to 2 rows.
 - **Known gaps:** 21 staff-name readings unverified (docs/re/graphics.md).
-- **Next:** user decision on publishing.
+- **Next:** player reports.
 - **Open bugs:** none filed (`gh issue list --label bug`).
-- **Waiting on the user:** publish v1.0?
+- **Waiting on the user:** nothing.

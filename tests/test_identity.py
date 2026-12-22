@@ -30,6 +30,7 @@ def test_replace_same_and_grow():
     assert rom.data == ORIG
     rom.replace(fid, old + b'x' * 4096)
     assert rom.read(fid) == old + b'x' * 4096
+    assert rom.data[0x15E:0x160] == ORIG[0x15E:0x160]  # the dump's header CRC, still valid (nds.keep_crc)
     assert struct.unpack_from('<H', rom.data, 0x15E)[0] == nds.crc16(rom.data[:0x15E])
 
 

@@ -56,6 +56,11 @@ NOTES
 
 - English logo after the official "Heaven's Lost Property Forte" logo.
 
+CHANGES
+v1.1  The ROM's header checksum now matches the original Japanese ROM. Some flashcart menus and nds-bootstrap use
+      it to recognise a game. Text and graphics are the same as v1.0. Not tested on hardware.
+v1.0  First release.
+
 KNOWN ISSUES
 - Some staff-roll name readings are best guesses; where Japanese credits crossed character art the
   cleaned-up area is slightly blurred.

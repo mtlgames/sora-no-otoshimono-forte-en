@@ -59,7 +59,7 @@ cd sora-no-otoshimono-forte-en
 #   (134,217,728 bytes, SHA-1 c0a72e86c250ab8b4c8eeee9834a488328e805ee; the build refuses any other dump, see rom.sha1)
 python -X utf8 tools/build.py                          # -> build/sora-en.nds
 python -X utf8 tools/check.py                          # tests
-python -X utf8 tools/release.py v1.0                   # xdelta patch + README + zip
+python -X utf8 tools/release.py v1.1                   # xdelta patch + README + zip
 ```
 
 ## Support
