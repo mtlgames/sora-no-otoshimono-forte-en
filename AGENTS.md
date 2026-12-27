@@ -10,7 +10,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Text batches: `tools/batches.py split|check|merge|fit|status`; global term swap: `tools/retext.py "old=>new"`; review samples: `tools/pairs.py`.
 - Graphics: specs in gfx/edits/ (gfx/README.md), `tools/gfxedit.py orig|preview SPEC`; inventory docs/re/graphics.md.
 - Release:  `python -X utf8 tools/release.py vX.Y` -> release/*.zip (xdelta3 via scoop); never publish without the user.
-- Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
+- Clean:    `python -X utf8 $SKILL/scripts/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths
 - Original ROM: `rom/sora-forte.nds` (gitignored; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`; MD5 in docs/re/README.md). Emulator: DeSmuME QA fork qa-1 in `tools/desmume-qa/DeSmuME.exe` (gitignored; emu.py finds it; headless, ~4 s per 900 frames). Savestates: `work/states/`. Scratch: `work/`.
